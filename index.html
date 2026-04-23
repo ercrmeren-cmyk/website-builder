@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eren Web Studio — We craft modern websites, interfaces, and custom software for ambitious brands.">
+  <title>Eren Web Studio — Digital Agency</title>
+  <script>
+    (function () {
+      try {
+        var th = localStorage.getItem("eren-theme");
+        if (th === "dark" || th === "light") document.documentElement.setAttribute("data-theme", th);
+        var lg = localStorage.getItem("eren-lang");
+        if (lg === "tr" || lg === "en") document.documentElement.setAttribute("lang", lg);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__blob ambient__blob--1"></span>
+    <span class="ambient__blob ambient__blob--2"></span>
+    <span class="ambient__blob ambient__blob--3"></span>
+  </div>
+
+  <header class="nav" data-nav>
+    <div class="nav__inner container">
+      <a class="nav__logo" href="#">Eren Web Studio</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__toolbar">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="theme.toggle">Toggle theme</span>
+        </button>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contact" data-i18n="nav.getQuote">Get a Quote</a>
+      </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-haspopup="true" data-menu-toggle>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </div>
+    <div class="nav__backdrop" data-nav-backdrop hidden aria-hidden="true"></div>
+    <div
+      class="nav__mobile"
+      id="mobile-menu"
+      role="dialog"
+      aria-labelledby="mobile-menu-title"
+      hidden
+      data-mobile-menu
+    >
+      <div class="nav__mobile-head">
+        <h2 class="nav__mobile-title" id="mobile-menu-title" data-i18n="menu.title">Menu</h2>
+        <button type="button" class="nav__close" data-menu-close aria-label="Close menu">
+          <span aria-hidden="true" class="nav__close-icon">×</span>
+        </button>
+      </div>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <div class="nav__mobile-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="theme.toggle">Toggle theme</span>
+        </button>
+      </div>
+      <a class="btn btn--primary" href="#contact" data-i18n="nav.getQuote">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Digital agency · Ship with confidence</p>
+          <h1 id="hero-title" class="hero__title" data-i18n="hero.title">We Build Modern Websites &amp; Digital Products</h1>
+          <p class="hero__lede" data-i18n="hero.subtitle">
+            Strategy, design, and engineering under one roof—meticulous craftsmanship for brands that care about detail.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary btn--lg" href="#contact" data-i18n="hero.ctaQuote">Get a Quote</a>
+            <a class="btn btn--outline btn--lg" href="#projects" data-i18n="hero.ctaProjects">View Projects</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card">
+            <div class="hero__card-header">
+              <span class="hero__dot"></span>
+              <span class="hero__dot hero__dot--amber"></span>
+              <span class="hero__dot hero__dot--green"></span>
+            </div>
+            <div class="hero__card-body">
+              <div class="hero__skeleton hero__skeleton--wide"></div>
+              <div class="hero__skeleton hero__skeleton--mid"></div>
+              <div class="hero__skeleton-row">
+                <div class="hero__skeleton hero__skeleton--short"></div>
+                <div class="hero__skeleton hero__skeleton--short"></div>
+              </div>
+              <div class="hero__pulse"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section__header section__header--narrow">
+          <p class="eyebrow" data-i18n="services.eyebrow">What we do</p>
+          <h2 id="services-title" class="section__title" data-i18n="services.title">Services built around your roadmap</h2>
+          <p class="section__lede" data-i18n="services.lede">From first workshop to launch, we partner with product and marketing teams to ship polished experiences.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.web.title">Web Development</h3>
+            <p class="feature-card__text" data-i18n="services.web.desc">Performant sites and web apps—React, semantic HTML, and APIs that scale with your traffic.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 9h6M9 15h4"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.ui.title">UI/UX Design</h3>
+            <p class="feature-card__text" data-i18n="services.ui.desc">Research-backed flows, design systems, and prototypes your developers can implement without guesswork.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.ecom.title">E-commerce Solutions</h3>
+            <p class="feature-card__text" data-i18n="services.ecom.desc">Stores that convert—catalogs, checkout, payments, and ops integrations tailored to how you sell.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.custom.title">Custom Software Development</h3>
+            <p class="feature-card__text" data-i18n="services.custom.desc">Dashboards, internal tools, and integrations—clean architecture and documentation your team can own.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Portfolio</p>
+          <h2 id="projects-title" class="section__title" data-i18n="projects.title">Selected work</h2>
+          <p class="section__lede" data-i18n="projects.lede">Recent engagements—brand sites, commerce, and internal platforms.</p>
+        </header>
+
+        <div class="portfolio__grid">
+          <article class="portfolio__card">
+            <div class="portfolio__thumb portfolio__thumb--a"></div>
+            <div class="portfolio__meta">
+              <span class="portfolio__tag" data-i18n="projects.tag1">Fintech</span>
+              <h3 class="portfolio__name" data-i18n="projects.item1.title">Atlas Banking</h3>
+            </div>
+          </article>
+          <article class="portfolio__card">
+            <div class="portfolio__thumb portfolio__thumb--b"></div>
+            <div class="portfolio__meta">
+              <span class="portfolio__tag" data-i18n="projects.tag2">Retail</span>
+              <h3 class="portfolio__name" data-i18n="projects.item2.title">North Supply Co.</h3>
+            </div>
+          </article>
+          <article class="portfolio__card">
+            <div class="portfolio__thumb portfolio__thumb--c"></div>
+            <div class="portfolio__meta">
+              <span class="portfolio__tag" data-i18n="projects.tag3">Health</span>
+              <h3 class="portfolio__name" data-i18n="projects.item3.title">Vita Patient Portal</h3>
+            </div>
+          </article>
+          <article class="portfolio__card">
+            <div class="portfolio__thumb portfolio__thumb--d"></div>
+            <div class="portfolio__meta">
+              <span class="portfolio__tag" data-i18n="projects.tag4">SaaS</span>
+              <h3 class="portfolio__name" data-i18n="projects.item4.title">Pulse Analytics</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow" data-i18n="process.eyebrow">How we work</p>
+          <h2 id="process-title" class="section__title" data-i18n="process.title">How We Work</h2>
+          <p class="section__lede" data-i18n="process.lede">A transparent rhythm—so you always know what ships next.</p>
+        </header>
+
+        <ol class="process__steps">
+          <li class="process__step">
+            <span class="process__num">01</span>
+            <h3 class="process__name" data-i18n="process.step1.title">Discovery</h3>
+            <p class="process__desc" data-i18n="process.step1.desc">Goals, users, constraints—we align stakeholders and define success metrics together.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__num">02</span>
+            <h3 class="process__name" data-i18n="process.step2.title">Design</h3>
+            <p class="process__desc" data-i18n="process.step2.desc">Wireframes to high-fidelity UI—iterative reviews until the experience feels inevitable.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__num">03</span>
+            <h3 class="process__name" data-i18n="process.step3.title">Development</h3>
+            <p class="process__desc" data-i18n="process.step3.desc">Clean code, staging previews, and QA—shipping in milestones you can demo internally.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__num">04</span>
+            <h3 class="process__name" data-i18n="process.step4.title">Launch</h3>
+            <p class="process__desc" data-i18n="process.step4.desc">Performance checks, analytics, handover docs—and optional retainers for what comes next.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow" data-i18n="testimonials.eyebrow">Clients</p>
+          <h2 id="testimonials-title" class="section__title" data-i18n="testimonials.title">What partners say</h2>
+        </header>
+
+        <div class="quote-slider" data-quote-slider>
+          <button type="button" class="quote-slider__btn quote-slider__btn--prev" data-slider-prev aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="quote-slider__viewport">
+            <div class="quote-slider__track" data-slider-track>
+              <figure class="quote-slider__slide">
+                <blockquote data-i18n="testimonial1.quote">“Eren Web Studio shipped our marketing site ahead of schedule—communication was crisp every week.”</blockquote>
+                <figcaption>
+                  <span class="quote-slider__name" data-i18n="testimonial1.name">Sarah Chen</span>
+                  <span class="quote-slider__role" data-i18n="testimonial1.role">VP Marketing · Atlas Banking</span>
+                </figcaption>
+              </figure>
+              <figure class="quote-slider__slide">
+                <blockquote data-i18n="testimonial2.quote">“They translated our brand guidelines into a storefront our ops team can actually run day to day.”</blockquote>
+                <figcaption>
+                  <span class="quote-slider__name" data-i18n="testimonial2.name">James Miller</span>
+                  <span class="quote-slider__role" data-i18n="testimonial2.role">Founder · North Supply Co.</span>
+                </figcaption>
+              </figure>
+              <figure class="quote-slider__slide">
+                <blockquote data-i18n="testimonial3.quote">“Our patient portal finally feels trustworthy—accessibility and performance were non‑negotiable; they delivered.”</blockquote>
+                <figcaption>
+                  <span class="quote-slider__name" data-i18n="testimonial3.name">Dr. Elena Ruiz</span>
+                  <span class="quote-slider__role" data-i18n="testimonial3.role">Clinical Director · Vita Health</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <button type="button" class="quote-slider__btn quote-slider__btn--next" data-slider-next aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+          <div class="quote-slider__dots" data-slider-dots></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__card">
+          <div class="contact__intro">
+            <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Start Your Project</h2>
+            <p class="contact__lede" data-i18n="contact.lede">Tell us about scope, timeline, and budget—we respond within two business days.</p>
+          </div>
+          <form class="contact__form" action="#" method="post">
+            <label class="contact__label">
+              <span data-i18n="contact.labelName">Name</span>
+              <input type="text" name="name" autocomplete="name" data-i18n-placeholder="contact.placeholderName" placeholder="Your name">
+            </label>
+            <label class="contact__label">
+              <span data-i18n="contact.labelEmail">Email</span>
+              <input type="email" name="email" autocomplete="email" data-i18n-placeholder="contact.placeholderEmail" placeholder="you@company.com">
+            </label>
+            <label class="contact__label contact__label--full">
+              <span data-i18n="contact.labelMessage">Project details</span>
+              <textarea name="message" rows="4" data-i18n-placeholder="contact.placeholderMessage" placeholder="Briefly describe goals and timeline"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--lg contact__submit" data-i18n="contact.submit">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">Eren Web Studio</span>
+      <span class="footer__copy" data-i18n="footer.copy">© 2026 Eren Web Studio. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
