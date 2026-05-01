@@ -3,24 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Eren Web Studio — We craft modern websites, interfaces, and custom software for ambitious brands.">
-  <title>Eren Web Studio — Digital Agency</title>
+  <meta name="description" content="Ern Web Studio — We craft modern websites, interfaces, and custom software for ambitious brands.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c10" media="(prefers-color-scheme: dark)">
+  <title>Ern Web Studio — Digital Agency</title>
   <script>
     (function () {
       try {
-        var th = localStorage.getItem("eren-theme");
+        var th = localStorage.getItem("ern-theme");
         if (th === "dark" || th === "light") document.documentElement.setAttribute("data-theme", th);
-        var lg = localStorage.getItem("eren-lang");
+        var lg = localStorage.getItem("ern-lang");
         if (lg === "tr" || lg === "en") document.documentElement.setAttribute("lang", lg);
       } catch (e) {}
     })();
   </script>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- X-Frame-Options: SAMEORIGIN must be set as an HTTP response header on the server. For GitHub Pages, use _headers file or Cloudflare rules. -->
 </head>
 <body>
+  <p class="site-status" data-site-status hidden></p>
   <div class="ambient" aria-hidden="true">
     <span class="ambient__blob ambient__blob--1"></span>
     <span class="ambient__blob ambient__blob--2"></span>
@@ -29,7 +36,14 @@
 
   <header class="nav" data-nav>
     <div class="nav__inner container">
-      <a class="nav__logo" href="#">Eren Web Studio</a>
+      <a class="nav__logo" href="#" aria-label="Ern Web Studio">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 6.5h11M5 14h8.5M5 21.5h11" />
+          <path d="M15.5 6.5 19 21.5 22.5 11 26 21.5" />
+          <path d="M12.5 6.5v15" />
+        </svg>
+        <span class="nav__logo-text">Ern Web Studio</span>
+      </a>
       <nav class="nav__links" aria-label="Primary">
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#projects" data-i18n="nav.projects">Projects</a>
@@ -63,7 +77,15 @@
       data-mobile-menu
     >
       <div class="nav__mobile-head">
-        <h2 class="nav__mobile-title" id="mobile-menu-title" data-i18n="menu.title">Menu</h2>
+        <a class="nav__logo nav__logo--mobile" href="/" aria-label="Ern Web Studio">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 6.5h11M5 14h8.5M5 21.5h11" />
+            <path d="M15.5 6.5 19 21.5 22.5 11 26 21.5" />
+            <path d="M12.5 6.5v15" />
+          </svg>
+          <span class="nav__logo-text">Ern Web Studio</span>
+        </a>
+        <h2 class="nav__mobile-title sr-only" id="mobile-menu-title" data-i18n="menu.title">Menu</h2>
         <button type="button" class="nav__close" data-menu-close aria-label="Close menu">
           <span aria-hidden="true" class="nav__close-icon">×</span>
         </button>
@@ -102,21 +124,95 @@
           </div>
         </div>
         <div class="hero__visual" aria-hidden="true">
-          <div class="hero__card">
-            <div class="hero__card-header">
-              <span class="hero__dot"></span>
-              <span class="hero__dot hero__dot--amber"></span>
-              <span class="hero__dot hero__dot--green"></span>
+          <div class="hero__visual-card">
+            <img src="pic/web1.png" alt="Ern Web Studio — web design preview" class="hero__visual-img" loading="eager" fetchpriority="high" decoding="async" width="520" height="320">
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              <span data-i18n="hero.badge">Trusted partner</span>
             </div>
-            <div class="hero__card-body">
-              <div class="hero__skeleton hero__skeleton--wide"></div>
-              <div class="hero__skeleton hero__skeleton--mid"></div>
-              <div class="hero__skeleton-row">
-                <div class="hero__skeleton hero__skeleton--short"></div>
-                <div class="hero__skeleton hero__skeleton--short"></div>
+            <div class="hero__features">
+              <div class="hero__feature-item">
+                <div class="hero__feature-icon">
+                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12 3 1.8 4.7L19 9.5l-4 3.2 1.2 5.3L12 15.2 7.8 18l1.2-5.3-4-3.2 5.2-1.8L12 3Z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="hero__feature-title" data-i18n="hero.feature1.title">Pixel-perfect delivery</p>
+                  <p class="hero__feature-sub" data-i18n="hero.feature1.sub">Every detail crafted with intent</p>
+                </div>
               </div>
-              <div class="hero__pulse"></div>
+              <div class="hero__feature-item">
+                <div class="hero__feature-icon">
+                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3 5 6v6c0 4.8 3.1 7.9 7 9 3.9-1.1 7-4.2 7-9V6l-7-3Z" />
+                    <path d="M9.5 12.5 11.2 14 14.8 10.5" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="hero__feature-title" data-i18n="hero.feature2.title">Transparent process</p>
+                  <p class="hero__feature-sub" data-i18n="hero.feature2.sub">Clear milestones, no surprises</p>
+                </div>
+              </div>
+              <div class="hero__feature-item">
+                <div class="hero__feature-icon">
+                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12h18M12 3a9.7 9.7 0 0 1 3.5 9A9.7 9.7 0 0 1 12 21a9.7 9.7 0 0 1-3.5-9A9.7 9.7 0 0 1 12 3Z" />
+                    <path d="M4.5 7.5h15M4.5 16.5h15" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="hero__feature-title" data-i18n="hero.feature3.title">Remote & local projects</p>
+                  <p class="hero__feature-sub" data-i18n="hero.feature3.sub">Istanbul-based, working globally</p>
+                </div>
+              </div>
             </div>
+            <div class="hero__stats">
+              <div class="hero__stat hero__stat--trust">
+                <span class="hero__stat-icon" aria-hidden="true">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l1-7Z"/></svg>
+                </span>
+                <span class="hero__stat-label" data-i18n="hero.trust2">Fast delivery</span>
+              </div>
+              <div class="hero__stat hero__stat--trust">
+                <span class="hero__stat-icon" aria-hidden="true">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9 17l11-11"/></svg>
+                </span>
+                <span class="hero__stat-label" data-i18n="hero.trust3">SEO optimized</span>
+              </div>
+              <div class="hero__stat hero__stat--trust">
+                <span class="hero__stat-icon" aria-hidden="true">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg>
+                </span>
+                <span class="hero__stat-label" data-i18n="hero.trust4">Premium design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-bar section--compact" aria-label="Studio highlights">
+      <div class="container">
+        <div class="stats-bar__grid">
+          <div class="stats-bar__item">
+            <span class="stats-bar__num">10+</span>
+            <span class="stats-bar__label" data-i18n="stats.services">Services offered</span>
+          </div>
+          <div class="stats-bar__divider"></div>
+          <div class="stats-bar__item">
+            <span class="stats-bar__num">12+</span>
+            <span class="stats-bar__label" data-i18n="stats.projects">Projects delivered</span>
+          </div>
+          <div class="stats-bar__divider"></div>
+          <div class="stats-bar__item">
+            <span class="stats-bar__num">100%</span>
+            <span class="stats-bar__label" data-i18n="stats.satisfaction">Client satisfaction</span>
+          </div>
+          <div class="stats-bar__divider"></div>
+          <div class="stats-bar__item">
+            <span class="stats-bar__num">2d</span>
+            <span class="stats-bar__label" data-i18n="stats.response">Avg. response time</span>
           </div>
         </div>
       </div>
@@ -162,6 +258,117 @@
             <h3 class="feature-card__title" data-i18n="services.custom.title">Custom Software Development</h3>
             <p class="feature-card__text" data-i18n="services.custom.desc">Dashboards, internal tools, and integrations—clean architecture and documentation your team can own.</p>
           </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.seo.title">SEO</h3>
+            <p class="feature-card__text" data-i18n="services.seo.desc">Search-engine optimized architecture, metadata strategy, and content structure built to rank.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-4"/><path d="M8 16V8"/><path d="M12 18V6"/><path d="M16 16V8"/><path d="M20 14v-4"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.marketing.title">Digital Marketing</h3>
+            <p class="feature-card__text" data-i18n="services.marketing.desc">Campaigns, funnels, and paid strategies that convert attention into measurable results.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 15 5-5 4 4 3-3 6 6"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.graphic.title">Graphic Design</h3>
+            <p class="feature-card__text" data-i18n="services.graphic.desc">Brand identity, visual systems, and production-ready assets that communicate quality.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="m8 11 8-4"/><path d="m8 13 8 4"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.social.title">Social Media</h3>
+            <p class="feature-card__text" data-i18n="services.social.desc">Content planning, community management, and growth strategies across key platforms.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 19h2"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.mobile.title">Mobile Applications</h3>
+            <p class="feature-card__text" data-i18n="services.mobile.desc">Cross-platform mobile apps with clean UX, fast performance, and maintainable codebases.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/><path d="M3 4h2l2.2 10.5a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H7"/></svg>
+            </div>
+            <h3 class="feature-card__title" data-i18n="services.ecommerce.title">E-Commerce Solutions</h3>
+            <p class="feature-card__text" data-i18n="services.ecommerce.desc">End-to-end e-commerce: platform selection, integration, catalog, checkout, and operations.</p>
+          </article>
+        </div>
+
+        <div class="services__feature-row">
+          <div class="services__feature-img-wrap">
+            <img src="pic/digital1.jpg" alt="Digital solutions overview" class="services__feature-img" loading="lazy" decoding="async" width="600" height="420">
+          </div>
+          <div class="services__feature-content">
+            <p class="eyebrow" data-i18n="services.feature.eyebrow">Full-service digital studio</p>
+            <h3 class="services__feature-title" data-i18n="services.feature.title">From first idea to live product — and beyond.</h3>
+            <p data-i18n="services.feature.desc">We handle strategy, design, development, and growth so you can focus on building your business. Every service is connected, every deliverable is intentional.</p>
+            <a class="btn btn--primary" href="#contact" data-i18n="services.feature.cta">Start a project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-prop section" id="why-us" aria-labelledby="why-us-title">
+      <div class="container">
+        <header class="section__header section__header--narrow">
+          <p class="eyebrow" data-i18n="whyus.eyebrow">Why Ern Web Studio</p>
+          <h2 id="why-us-title" class="section__title" data-i18n="whyus.title">Everything you need. Nothing you don't.</h2>
+          <p class="section__lede" data-i18n="whyus.lede">We build complete digital presences — not just websites.</p>
+        </header>
+        <div class="value-prop__grid">
+          <div class="value-prop__item">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l1-7Z"/></svg>
+            <h3 data-i18n="whyus.item1.title">Fast & SEO-Ready</h3>
+            <p data-i18n="whyus.item1.desc">Optimized loading, semantic HTML, and structured data from day one.</p>
+          </div>
+          <div class="value-prop__item">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/></svg>
+            <h3 data-i18n="whyus.item2.title">Fully Responsive</h3>
+            <p data-i18n="whyus.item2.desc">Every layout adapts beautifully across phones, tablets, and desktops.</p>
+          </div>
+          <div class="value-prop__item">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M10 19v-8"/><path d="M16 19v-5"/><path d="M22 19v-12"/></svg>
+            <h3 data-i18n="whyus.item3.title">Conversion-Focused</h3>
+            <p data-i18n="whyus.item3.desc">Strategic CTA placement, trust signals, and user flows built to convert.</p>
+          </div>
+          <div class="value-prop__item">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1 1 0 0 0 .2 1.1l.1.1a1 1 0 0 1 0 1.4l-1.2 1.2a1 1 0 0 1-1.4 0l-.1-.1a1 1 0 0 0-1.1-.2 1 1 0 0 0-.6.9V20a1 1 0 0 1-1 1h-1.6a1 1 0 0 1-1-1v-.2a1 1 0 0 0-.6-.9 1 1 0 0 0-1.1.2l-.1.1a1 1 0 0 1-1.4 0L4.3 18a1 1 0 0 1 0-1.4l.1-.1a1 1 0 0 0 .2-1.1 1 1 0 0 0-.9-.6H3.5a1 1 0 0 1-1-1v-1.6a1 1 0 0 1 1-1h.2a1 1 0 0 0 .9-.6 1 1 0 0 0-.2-1.1l-.1-.1a1 1 0 0 1 0-1.4L5.5 4a1 1 0 0 1 1.4 0l.1.1a1 1 0 0 0 1.1.2 1 1 0 0 0 .6-.9V3.2a1 1 0 0 1 1-1h1.6a1 1 0 0 1 1 1v.2a1 1 0 0 0 .6.9 1 1 0 0 0 1.1-.2l.1-.1a1 1 0 0 1 1.4 0l1.2 1.2a1 1 0 0 1 0 1.4l-.1.1a1 1 0 0 0-.2 1.1 1 1 0 0 0 .9.6h.2a1 1 0 0 1 1 1v1.6a1 1 0 0 1-1 1h-.2a1 1 0 0 0-.9.6Z"/></svg>
+            <h3 data-i18n="whyus.item4.title">Easy to Manage</h3>
+            <p data-i18n="whyus.item4.desc">Admin panels and CMS integrations so your team can update content independently.</p>
+          </div>
+          <div class="value-prop__item">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-3-6.3"/><path d="M20 4v6h-6"/></svg>
+            <h3 data-i18n="whyus.item5.title">WhatsApp Integration</h3>
+            <p data-i18n="whyus.item5.desc">Instant contact via WhatsApp button — a proven conversion boost for Turkish markets.</p>
+          </div>
+          <div class="value-prop__item">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+            <h3 data-i18n="whyus.item6.title">Blog & SEO Content</h3>
+            <p data-i18n="whyus.item6.desc">Built-in blog architecture to publish SEO content and grow organic traffic over time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visual-break" aria-hidden="true">
+      <div class="visual-break__inner">
+        <img src="pic/digitalmain.jpg" alt="Digital strategy in action" class="visual-break__img" loading="lazy" decoding="async" width="1440" height="480">
+        <div class="visual-break__overlay">
+          <p class="visual-break__caption" data-i18n="visual.caption">End-to-end digital solutions — from strategy to launch.</p>
         </div>
       </div>
     </section>
@@ -215,23 +422,23 @@
           <p class="section__lede" data-i18n="process.lede">A transparent rhythm—so you always know what ships next.</p>
         </header>
 
-        <ol class="process__steps">
-          <li class="process__step">
+        <ol class="process__steps" role="list">
+          <li class="process__step" role="listitem">
             <span class="process__num">01</span>
             <h3 class="process__name" data-i18n="process.step1.title">Discovery</h3>
             <p class="process__desc" data-i18n="process.step1.desc">Goals, users, constraints—we align stakeholders and define success metrics together.</p>
           </li>
-          <li class="process__step">
+          <li class="process__step" role="listitem">
             <span class="process__num">02</span>
             <h3 class="process__name" data-i18n="process.step2.title">Design</h3>
             <p class="process__desc" data-i18n="process.step2.desc">Wireframes to high-fidelity UI—iterative reviews until the experience feels inevitable.</p>
           </li>
-          <li class="process__step">
+          <li class="process__step" role="listitem">
             <span class="process__num">03</span>
             <h3 class="process__name" data-i18n="process.step3.title">Development</h3>
             <p class="process__desc" data-i18n="process.step3.desc">Clean code, staging previews, and QA—shipping in milestones you can demo internally.</p>
           </li>
-          <li class="process__step">
+          <li class="process__step" role="listitem">
             <span class="process__num">04</span>
             <h3 class="process__name" data-i18n="process.step4.title">Launch</h3>
             <p class="process__desc" data-i18n="process.step4.desc">Performance checks, analytics, handover docs—and optional retainers for what comes next.</p>
@@ -249,12 +456,12 @@
 
         <div class="quote-slider" data-quote-slider>
           <button type="button" class="quote-slider__btn quote-slider__btn--prev" data-slider-prev aria-label="Previous testimonial">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
-          <div class="quote-slider__viewport">
+          <div class="quote-slider__viewport" aria-live="polite">
             <div class="quote-slider__track" data-slider-track>
               <figure class="quote-slider__slide">
-                <blockquote data-i18n="testimonial1.quote">“Eren Web Studio shipped our marketing site ahead of schedule—communication was crisp every week.”</blockquote>
+                <blockquote data-i18n="testimonial1.quote">“Ern Web Studio shipped our marketing site ahead of schedule—communication was crisp every week.”</blockquote>
                 <figcaption>
                   <span class="quote-slider__name" data-i18n="testimonial1.name">Sarah Chen</span>
                   <span class="quote-slider__role" data-i18n="testimonial1.role">VP Marketing · Atlas Banking</span>
@@ -277,7 +484,7 @@
             </div>
           </div>
           <button type="button" class="quote-slider__btn quote-slider__btn--next" data-slider-next aria-label="Next testimonial">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
           </button>
           <div class="quote-slider__dots" data-slider-dots></div>
         </div>
@@ -290,21 +497,44 @@
           <div class="contact__intro">
             <h2 id="contact-title" class="contact__title" data-i18n="contact.title">Start Your Project</h2>
             <p class="contact__lede" data-i18n="contact.lede">Tell us about scope, timeline, and budget—we respond within two business days.</p>
+            <div class="contact__details">
+              <a class="contact__detail-link" href="mailto:ernwebstudio@gmail.com" aria-label="Send email to Ern Web Studio">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+                <span>ernwebstudio@gmail.com</span>
+              </a>
+              <a class="contact__detail-link" href="tel:+905072882279" aria-label="Call Ern Web Studio">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.7 19.7 0 0 1 2.1 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 2.8a2 2 0 0 1-.4 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.4 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+                <span>+90 507 288 22 79</span>
+              </a>
+            </div>
           </div>
           <form class="contact__form" action="#" method="post">
             <label class="contact__label">
               <span data-i18n="contact.labelName">Name</span>
-              <input type="text" name="name" autocomplete="name" data-i18n-placeholder="contact.placeholderName" placeholder="Your name">
+              <input type="text" name="name" autocomplete="name" maxlength="100" required aria-required="true" data-i18n-placeholder="contact.placeholderName" placeholder="Your name">
             </label>
             <label class="contact__label">
               <span data-i18n="contact.labelEmail">Email</span>
-              <input type="email" name="email" autocomplete="email" data-i18n-placeholder="contact.placeholderEmail" placeholder="you@company.com">
+              <input type="email" name="email" autocomplete="email" maxlength="254" required aria-required="true" data-i18n-placeholder="contact.placeholderEmail" placeholder="you@company.com">
             </label>
             <label class="contact__label contact__label--full">
               <span data-i18n="contact.labelMessage">Project details</span>
-              <textarea name="message" rows="4" data-i18n-placeholder="contact.placeholderMessage" placeholder="Briefly describe goals and timeline"></textarea>
+              <textarea id="contact-message" name="message" rows="4" maxlength="750" required aria-required="true" aria-describedby="contact-message-help contact-message-counter" data-i18n-placeholder="contact.placeholderMessage" placeholder="Briefly describe goals and timeline"></textarea>
+              <div class="contact__message-meta">
+                <p id="contact-message-help" class="contact__message-help" data-i18n="contact.messageHelp">Use up to 750 characters. Keep it clear and specific.</p>
+                <p id="contact-message-counter" class="contact__message-counter" data-message-counter aria-live="polite">0 / 750</p>
+              </div>
             </label>
+            <div class="contact__honeypot-wrap" aria-hidden="true">
+              <label for="contact-website">Website</label>
+              <input id="contact-website" type="text" name="website" autocomplete="off" tabindex="-1">
+            </div>
+            <div class="contact__captcha contact__label--full">
+              <div class="g-recaptcha" data-sitekey="YOUR_RECAPTCHA_SITE_KEY"></div>
+              <p class="contact__captcha-note" data-i18n="contact.captchaNote">Spam protection enabled.</p>
+            </div>
             <button type="submit" class="btn btn--primary btn--lg contact__submit" data-i18n="contact.submit">Send message</button>
+            <p class="contact__status" data-contact-status role="status" aria-live="polite" hidden></p>
           </form>
         </div>
       </div>
@@ -313,11 +543,47 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <span class="footer__brand">Eren Web Studio</span>
-      <span class="footer__copy" data-i18n="footer.copy">© 2026 Eren Web Studio. All rights reserved.</span>
+      <div class="footer__col footer__col--brand">
+        <div class="footer__brand-wrap" aria-label="Ern Web Studio">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 6.5h11M5 14h8.5M5 21.5h11" />
+            <path d="M15.5 6.5 19 21.5 22.5 11 26 21.5" />
+            <path d="M12.5 6.5v15" />
+          </svg>
+          <span class="nav__logo-text">Ern Web Studio</span>
+        </div>
+        <p class="footer__tagline" data-i18n="footer.tagline">Meaningful digital experiences.</p>
+      </div>
+      <div class="footer__col footer__col--contact">
+        <h3 class="footer__col-title">Get in Touch</h3>
+        <a class="footer__link" href="mailto:ernwebstudio@gmail.com" aria-label="Send email to Ern Web Studio">ernwebstudio@gmail.com</a>
+        <a class="footer__link" href="tel:+905072882279" aria-label="Call Ern Web Studio">+90 507 288 22 79</a>
+      </div>
+      <div class="footer__col footer__col--legal">
+        <h3 class="footer__col-title">Legal</h3>
+        <a class="footer__link" href="/privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a class="footer__link" href="/terms-of-use.html" data-i18n="footer.terms">Terms of Use</a>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy" data-i18n="footer.copy">© 2026 Ern Web Studio. All rights reserved.</span>
+      </div>
     </div>
   </footer>
 
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/905072882279"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact us on WhatsApp"
+  >
+    <svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">
+      <path d="M19.2 17.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7 0-.3-.2-1.4-.5-2.6-1.7-1-1-1.6-2.1-1.8-2.5-.2-.3 0-.5.1-.7.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.4-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3 1 2.6 1.1 2.8.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.8-.8 2.1-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4Z"/>
+      <path d="M16.1 3.2c-7 0-12.8 5.7-12.8 12.8 0 2.2.6 4.3 1.6 6.2L3.2 28.8l6.8-1.8c1.8 1 3.8 1.5 6 1.5h.1c7 0 12.8-5.7 12.8-12.8S23.2 3.2 16.1 3.2Zm0 23.1h-.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4 .9.9-3.9-.3-.4a10.5 10.5 0 0 1-1.6-5.6c0-5.8 4.8-10.6 10.7-10.6 2.8 0 5.5 1.1 7.5 3.1 2 2 3.1 4.7 3.1 7.5 0 5.9-4.7 10.6-10.5 10.6Z"/>
+    </svg>
+  </a>
+
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
   <script src="script.js"></script>
 </body>
 </html>

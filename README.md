@@ -1,4 +1,4 @@
-# Eren Web Studio Website
+# Ern Web Studio Website
 
 ## About
 This project is a modern, client-focused agency website designed to present services, build trust, and encourage high-quality leads.

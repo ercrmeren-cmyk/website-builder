@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ern Web Studio — We craft modern websites, interfaces, and custom software for ambitious brands.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c10" media="(prefers-color-scheme: dark)">
+  <title>Terms of Use — Ern Web Studio</title>
+  <script>
+    (function () {
+      try {
+        var th = localStorage.getItem("ern-theme");
+        if (th === "dark" || th === "light") document.documentElement.setAttribute("data-theme", th);
+        var lg = localStorage.getItem("ern-lang");
+        if (lg === "tr" || lg === "en") document.documentElement.setAttribute("lang", lg);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- X-Frame-Options: SAMEORIGIN must be set as an HTTP response header on the server. For GitHub Pages, use _headers file or Cloudflare rules. -->
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__blob ambient__blob--1"></span>
+    <span class="ambient__blob ambient__blob--2"></span>
+    <span class="ambient__blob ambient__blob--3"></span>
+  </div>
+
+  <header class="nav" data-nav>
+    <div class="nav__inner container">
+      <a class="nav__logo" href="/index.html" aria-label="Ern Web Studio">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 6.5h11M5 14h8.5M5 21.5h11" />
+          <path d="M15.5 6.5 19 21.5 22.5 11 26 21.5" />
+          <path d="M12.5 6.5v15" />
+        </svg>
+        <span class="nav__logo-text">Ern Web Studio</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/index.html#services" data-i18n="nav.services">Services</a>
+        <a href="/index.html#projects" data-i18n="nav.projects">Projects</a>
+        <a href="/index.html#process" data-i18n="nav.process">Process</a>
+        <a href="/index.html#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+        <a href="/index.html#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__toolbar">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="theme.toggle">Toggle theme</span>
+        </button>
+        <a class="btn btn--primary btn--sm nav__cta" href="/index.html#contact" data-i18n="nav.getQuote">Get a Quote</a>
+      </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-haspopup="true" data-menu-toggle>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </div>
+    <div class="nav__backdrop" data-nav-backdrop hidden aria-hidden="true"></div>
+    <div class="nav__mobile" id="mobile-menu" role="dialog" aria-labelledby="mobile-menu-title" hidden data-mobile-menu>
+      <div class="nav__mobile-head">
+        <a class="nav__logo nav__logo--mobile" href="/" aria-label="Ern Web Studio">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 6.5h11M5 14h8.5M5 21.5h11" />
+            <path d="M15.5 6.5 19 21.5 22.5 11 26 21.5" />
+            <path d="M12.5 6.5v15" />
+          </svg>
+          <span class="nav__logo-text">Ern Web Studio</span>
+        </a>
+        <h2 class="nav__mobile-title sr-only" id="mobile-menu-title" data-i18n="menu.title">Menu</h2>
+        <button type="button" class="nav__close" data-menu-close aria-label="Close menu">
+          <span aria-hidden="true" class="nav__close-icon">×</span>
+        </button>
+      </div>
+      <a href="/index.html#services" data-i18n="nav.services">Services</a>
+      <a href="/index.html#projects" data-i18n="nav.projects">Projects</a>
+      <a href="/index.html#process" data-i18n="nav.process">Process</a>
+      <a href="/index.html#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+      <a href="/index.html#contact" data-i18n="nav.contact">Contact</a>
+      <div class="nav__mobile-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="theme.toggle">Toggle theme</span>
+        </button>
+      </div>
+      <a class="btn btn--primary" href="/index.html#contact" data-i18n="nav.getQuote">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="section legal">
+    <div class="container legal__content">
+      <h1 data-i18n="legal.terms.title">Terms of Use</h1>
+
+      <h2 data-i18n="legal.terms.acceptanceTitle">Kabul / Acceptance</h2>
+      <p data-i18n="legal.terms.acceptanceBody">Bu web sitesini kullanarak işbu kullanım koşullarını kabul etmiş sayılırsınız.</p>
+
+      <h2 data-i18n="legal.terms.scopeTitle">Hizmet Kapsamı / Scope of Service</h2>
+      <p data-i18n="legal.terms.scopeBody">Site bilgilendirme amaçlıdır; içerikler hizmet taahhüdü veya garanti niteliği taşımaz.</p>
+
+      <h2 data-i18n="legal.terms.ipTitle">Fikri Mülkiyet / Intellectual Property</h2>
+      <p data-i18n="legal.terms.ipBody">Aksi belirtilmedikçe sitedeki tüm metinler, görseller ve marka unsurları Ern Web Studio’ya aittir.</p>
+
+      <h2 data-i18n="legal.terms.disclaimerTitle">Sorumluluk Reddi / Disclaimer</h2>
+      <p data-i18n="legal.terms.disclaimerBody">Site mevcut haliyle sunulur; kesinti, hata veya üçüncü taraf kaynaklı erişim sorunlarından dolayı sorumluluk kabul edilmez.</p>
+
+      <h2 data-i18n="legal.terms.lawTitle">Uygulanacak Hukuk / Governing Law</h2>
+      <p data-i18n="legal.terms.lawBody">Bu koşullarda Türkiye Cumhuriyeti hukuku uygulanır.</p>
+
+      <h2 data-i18n="legal.terms.contactTitle">İletişim / Contact</h2>
+      <p><a class="footer__link" href="mailto:ernwebstudio@gmail.com">ernwebstudio@gmail.com</a></p>
+
+      <h2 data-i18n="legal.lastUpdatedTitle">Güncelleme Tarihi / Last Updated</h2>
+      <p data-i18n="legal.lastUpdatedBody">01 May 2026</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <div class="footer__brand-wrap">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 6.5h11M5 14h8.5M5 21.5h11" />
+            <path d="M15.5 6.5 19 21.5 22.5 11 26 21.5" />
+            <path d="M12.5 6.5v15" />
+          </svg>
+          <span class="nav__logo-text">Ern Web Studio</span>
+        </div>
+        <p class="footer__tagline" data-i18n="footer.tagline">Meaningful digital experiences.</p>
+      </div>
+      <div class="footer__col footer__col--contact">
+        <h3 class="footer__col-title" data-i18n="footer.contactTitle">Get in Touch</h3>
+        <a class="footer__link" href="mailto:ernwebstudio@gmail.com" aria-label="Send email to Ern Web Studio">ernwebstudio@gmail.com</a>
+        <a class="footer__link" href="tel:+905072882279" aria-label="Call Ern Web Studio">+90 507 288 22 79</a>
+      </div>
+      <div class="footer__col footer__col--legal">
+        <h3 class="footer__col-title" data-i18n="footer.legalTitle">Legal</h3>
+        <a class="footer__link" href="/privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a class="footer__link" href="/terms-of-use.html" data-i18n="footer.terms">Terms of Use</a>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy" data-i18n="footer.copy">© 2026 Ern Web Studio. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
